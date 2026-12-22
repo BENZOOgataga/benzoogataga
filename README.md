@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BENZOOgataga/BENZOOgataga/main/assets/name-dark.svg?v=2">
-  <img src="https://raw.githubusercontent.com/BENZOOgataga/BENZOOgataga/main/assets/name-light.svg?v=2" width="100%" alt="BENZOOgataga">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BENZOOgataga/BENZOOgataga/main/assets/name-dark.svg?v=3">
+  <img src="https://raw.githubusercontent.com/BENZOOgataga/BENZOOgataga/main/assets/name-light.svg?v=3" width="100%" alt="BENZOOgataga">
 </picture>
 
 I'm a systems engineer in France. I write software, and I run the servers it lives on.
